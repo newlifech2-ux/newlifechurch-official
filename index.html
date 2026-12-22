@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="臺北新生基督教會官方網站：1960 年創立，位於台北市中山區新生北路二段125號。主日信息、聚會事工、最新消息與聯絡方式。" />
+<meta name="description" content="臺北新生基督教會官方網站：1960 年創立，位於台北市中山區新生北路二段125號。主日信息、週報與程序、聚會事工、最新消息與聯絡方式。" />
 <link rel="icon" href="data:," />
 <title>臺北新生基督教會官方網站</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -221,6 +221,21 @@
   .news-band .latest .t{font-family:"Noto Serif TC",serif;font-size:1.3rem;font-weight:900;margin:6px 0 2px}
   @media(max-width:860px){.news-band{grid-template-columns:1fr;padding:32px 24px}}
 
+  /* ── Weekly bulletin ── */
+  .weekly-band{
+    background:linear-gradient(135deg,#1f5c55 0%,#143d38 100%);color:#fdf3e0;border-radius:24px;
+    padding:44px;display:grid;grid-template-columns:1.3fr .7fr;gap:34px;align-items:center;box-shadow:var(--shadow);
+  }
+  .weekly-band h3{margin:0 0 10px;font-size:clamp(1.6rem,3.4vw,2.2rem)}
+  .weekly-band p{margin:0 0 14px;color:#d8efe8}
+  .weekly-band .latest{background:rgba(255,248,236,.1);border:1px solid rgba(255,233,189,.4);border-radius:16px;padding:22px}
+  .weekly-band .latest .k{letter-spacing:.24em;font-weight:900;color:#f3d9a7;font-size:.8rem}
+  .weekly-band .latest .t{font-family:"Noto Serif TC",serif;font-size:1.3rem;font-weight:900;margin:6px 0 2px}
+  .weekly-band .latest p{margin:0}
+  .weekly-points{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 24px;padding:0;list-style:none}
+  .weekly-points li{border:1px solid rgba(255,233,189,.55);border-radius:999px;padding:5px 16px;font-weight:800;color:#ffeecb}
+  @media(max-width:860px){.weekly-band{grid-template-columns:1fr;padding:32px 24px}}
+
   /* ── Contact ── */
   .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
   @media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
@@ -265,6 +280,7 @@
     <nav class="nav-links" aria-label="主要導覽">
       <a href="#about">關於我們</a>
       <a href="#sermons">主日信息</a>
+      <a href="#weekly">週報程序</a>
       <a href="#ministries">聚會與事工</a>
       <a href="#news">最新消息</a>
       <a href="#contact">聯絡我們</a>
@@ -289,6 +305,7 @@
       <div class="hero-cta">
         <a class="btn btn-gold" href="#contact">主日來訪 · 聯絡我們</a>
         <a class="btn btn-ghost" href="#sermons">聆聽近期主日信息</a>
+        <a class="btn btn-ghost" href="https://tinyurl.com/newlifechurch-weekly" target="_blank" rel="noopener">本週週報與程序 ↗</a>
       </div>
     </div>
   </div>
@@ -462,6 +479,35 @@
   </section>
 
   <!-- Ministries -->
+  <!-- Weekly bulletin -->
+  <section id="weekly">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="tag">週報與程序</div>
+        <h2>本週週報與程序</h2>
+        <p>每週主日的崇拜程序與週報消息，已整合在官方網站。點下方按鈕即可開啟公開版，連結固定顯示最新發布的一期。</p>
+        <div class="rule"></div>
+      </div>
+      <div class="weekly-band">
+        <div>
+          <h3>最新一期，隨時查看</h3>
+          <p>主日當天跟著程序一起敬拜，也可以在週間回顧本週消息與代禱事項。新的一期發布後，這個入口會自動顯示最新內容，不需要更換連結。</p>
+          <ul class="weekly-points">
+            <li>主日崇拜程序</li>
+            <li>週報消息</li>
+            <li>代禱事項</li>
+          </ul>
+          <a class="btn btn-gold" href="https://tinyurl.com/newlifechurch-weekly" target="_blank" rel="noopener">開啟最新一期週報與程序 ↗</a>
+        </div>
+        <div class="latest">
+          <div class="k">固定連結</div>
+          <div class="t">週報與程序（公開版）</div>
+          <p><a href="https://tinyurl.com/newlifechurch-weekly" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">tinyurl.com/newlifechurch-weekly</a><br>歡迎收藏，或分享給家人朋友一起查看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="ministries">
     <div class="wrap">
       <div class="sec-head">
@@ -583,13 +629,14 @@
     <nav aria-label="頁尾導覽">
       <a href="#about">關於我們</a>
       <a href="#sermons">主日信息</a>
+      <a href="#weekly">週報程序</a>
       <a href="#ministries">聚會與事工</a>
       <a href="#news">最新消息</a>
       <a href="#contact">聯絡我們</a>
       <a href="https://www.facebook.com/newlifech2" target="_blank" rel="noopener">Facebook 粉專 ↗</a>
     </nav>
   </div>
-  <div class="wrap src">本頁資料整理自臺北新生基督教會 Facebook 粉專公開資訊（2026 年 12 月）。聚會時間如有異動，以粉專公告為準。</div>
+  <div class="wrap src">本頁資料整理自臺北新生基督教會 Facebook 粉專公開資訊（2026 年 12 月）；週報與程序入口固定顯示公開版最新發布的一期。聚會時間如有異動，以粉專公告為準。</div>
 </footer>
 
 <script>
